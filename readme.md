@@ -24,17 +24,16 @@ Touch-Free Interaction: Provides an alternative method of interacting with a com
 
 Technologies Used
 
-Technology      Application
 
-Python          Core programming language
+Python    -      Core programming language
 
-OpenCV          Webcam access and image processing
+OpenCV    -     Webcam access and image processing
 
-MediaPipe       Hand landmark detection and tracking
+MediaPipe -     Hand landmark detection and tracking
 
-PyAutoGUI       Mouse movement and click automation
+PyAutoGUI -     Mouse movement and click automation
 
-Math            Distance calculation and coordinate processing
+Math      -     Distance calculation and coordinate processing
 
 How It Works
 
@@ -54,13 +53,11 @@ Mouse Interaction: When the distance falls below a predefined threshold, PyAutoG
 
 Gesture Controls
 
-Hand Movement/Gesture           Mouse Action
+Move palm      -                Move mouse cursor
 
-Move palm                       Move mouse cursor
+Pinch thumb and index finger  -  Perform mouse click
 
-Pinch thumb and index finger    Perform mouse click
-
-Press Q                         Exit the application
+Press Q                       - Exit the application
 
 Installation and Setup
 
